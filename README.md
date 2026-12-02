@@ -38,6 +38,7 @@ My interests span software engineering, electronics, AI-assisted development, au
 ---
 
 
+
 ## `02 / TECHNOLOGY STACK`
 
 <div align="center">
@@ -52,7 +53,7 @@ My interests span software engineering, electronics, AI-assisted development, au
 
 <br/>
 
-<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
+<img src="https://cdn.simpleicons.org/kicad/314CB0" width="48" height="48" alt="KiCad" />
 
 ### CREATIVE TOOLS
 
@@ -60,9 +61,10 @@ My interests span software engineering, electronics, AI-assisted development, au
 
 <br/>
 
-<img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
+<img src="https://cdn.simpleicons.org/davinciresolve/38BDF8" width="48" height="48" alt="DaVinci Resolve" />
 
 </div>
+
 
 
 ---
@@ -121,8 +123,6 @@ My interests span software engineering, electronics, AI-assisted development, au
 <img width="95%" src="https://streak-stats.demolab.com?user=xflaup&theme=tokyonight&hide_border=true&background=0B1220&ring=3B82F6&fire=38BDF8&currStreakLabel=60A5FA" />
 
 <br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=xflaup&bg_color=0B1220&color=C9D6E8&line=3B82F6&point=38BDF8&area=true&hide_border=true" />
 
 </div>
 
