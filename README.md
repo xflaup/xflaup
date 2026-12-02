@@ -37,23 +37,33 @@ My interests span software engineering, electronics, AI-assisted development, au
 
 ---
 
+
 ## `02 / TECHNOLOGY STACK`
 
 <div align="center">
 
 ### SOFTWARE ENGINEERING
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,nodejs,postgres,git,github,vscode&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,nextjs,react,nodejs,postgres,git,github,vscode&theme=dark&perline=6" alt="Software engineering technologies" />
 
 ### EMBEDDED SYSTEMS & ELECTRONICS
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux,cpp&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&theme=dark&perline=6" alt="Embedded systems" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
 
 ### CREATIVE TOOLS
 
-<img src="https://skillicons.dev/icons?i=photoshop,premiere,ae,figma,blender&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=photoshop,premiere,ae,figma&theme=dark&perline=6" alt="Creative tools" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/DaVinci%20Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white" alt="DaVinci Resolve" />
 
 </div>
+
 
 ---
 
@@ -114,6 +124,14 @@ My interests span software engineering, electronics, AI-assisted development, au
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=xflaup&bg_color=0B1220&color=C9D6E8&line=3B82F6&point=38BDF8&area=true&hide_border=true" />
 
+</div>
+
+<div align="center">
+  <img
+    src="./assets/divider.svg"
+    width="100%"
+    alt=""
+  />
 </div>
 
 ---
