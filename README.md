@@ -114,10 +114,6 @@ My interests span software engineering, electronics, AI-assisted development, au
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=xflaup&show_icons=true&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=38BDF8&text_color=C9D6E8&ring_color=3B82F6" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xflaup&layout=compact&langs_count=8&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=C9D6E8" />
-
 <br/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=xflaup&theme=tokyonight&hide_border=true&background=0B1220&ring=3B82F6&fire=38BDF8&currStreakLabel=60A5FA" />
